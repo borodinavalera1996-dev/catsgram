@@ -61,6 +61,10 @@ public class UserService {
         return first.isPresent();
     }
 
+    public Optional<User> findUserById(Long id) {
+        return Optional.of(users.get(id));
+    }
+
     private long getNextId() {
         long currentMaxId = users.keySet()
                 .stream()
